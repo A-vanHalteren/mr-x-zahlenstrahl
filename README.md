@@ -1,4 +1,3 @@
-Mr. X – Version 2
-
-Die index.html im bestehenden GitHub-Pages-Repository ersetzen.
-Adaptive Haupt- und Zwischenstriche, Beschriftungen und Zoom per Antippen.
+# Mr. X – Version 3.0
+Die index.html im bestehenden GitHub-Pages-Repository ersetzen. Keine Abhängigkeiten.
+Teilstrich- und Beschriftungsabstände werden in Schritten des gewählten Zahlenrasters eingestellt.
